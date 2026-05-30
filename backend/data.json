@@ -1,0 +1,64 @@
+{
+  "profile": {
+    "name": "David Kennedy Emmanuel",
+    "title": "Data Scientist | Business Analyst",
+    "bio": "Data Scientist specialized in Cloud Computing, DevOps and ML/AI Development.",
+    "photo": "/assets/images/profile.jpg",
+    "location": "Dar es Salaam, Tanzania"
+  },
+
+  "skills": [
+    "Python",
+    "Flask",
+    "SQL & MySQL",
+    "PHP & Laravel",
+    "HTML & CSS",
+    "JavaScript",
+    "Git & GitHub",
+    "Machine Learning",
+    "Data Analysis",
+    "Cloud Computing"
+  ],
+
+  "qualifications": [
+    {
+      "degree": "Bachelor of Science in Data Science",
+      "institution": "EASTC",
+      "year": "2026 - Present"
+    },
+    {
+      "degree": "Advanced Level Certificate",
+      "institution": "Pamba High School",
+      "year": "2023"
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "Portfolio Website",
+      "description": "Personal portfolio built with Flask and HTML, deployed on Vercel and Render.",
+      "tech": ["HTML", "CSS", "Flask"],
+      "link": "https://github.com/davidkennedyemmanuel-cyber"
+    },
+    {
+      "name": "Cyber Community Health Dashboard",
+      "description": "Professional Health Dashboard with smart AI for Health solutions.",
+      "tech": ["Node.js", "Python", "React"],
+      "link": "https://github.com/davidkennedyemmanuel-cyber"
+    },
+    {
+      "name": "ETL Pipeline",
+      "description": "Professional ETL Data pipeline with SQLite and Kafka.",
+      "tech": ["Python", "SQLite", "Kafka"],
+      "link": "https://github.com/davidkennedyemmanuel-cyber"
+    }
+  ],
+
+  "contact": {
+    "email": "davidkennedyemmanuel@gmail.com",
+    "phone": "+255 681 334 008",
+    "github": "https://github.com/davidkennedyemmanuel-cyber",
+    "whatsapp": "https://wa.me/255621775256",
+    "location": "Dar es Salaam, Tanzania"
+  }
+}

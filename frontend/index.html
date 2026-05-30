@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>David Kennedy Emmanuel | Data Scientist</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-logo">DK.</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#qualifications">Education</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" onclick="toggleMenu()">&#9776;</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="about">
+  <div class="hero-content">
+    <span class="hero-tag">👋 Available for work</span>
+    <h1 class="hero-name" id="hero-name">
+      <span>David Kennedy</span><br/>Emmanuel
+    </h1>
+    <p class="hero-title" id="hero-title">Data Scientist | Business Analyst</p>
+    <p class="hero-bio" id="hero-bio">
+      Data Scientist specialized in Cloud Computing, DevOps and ML/AI Development.
+    </p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact"  class="btn btn-outline">Get In Touch</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="avatar-ring">
+      <div class="avatar-circle" id="avatar-initials">DK</div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <div class="container">
+    <p class="section-label">What I use</p>
+    <h2 class="section-title">Skills</h2>
+    <p class="section-sub">Technologies & tools I work with</p>
+    <div class="section-line"></div>
+    <div class="skills-grid" id="skills-grid">
+      <div class="loading-bar"></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUALIFICATIONS -->
+<section class="section section-alt" id="qualifications">
+  <div class="container">
+    <p class="section-label">My background</p>
+    <h2 class="section-title">Education</h2>
+    <p class="section-sub">Academic qualifications</p>
+    <div class="section-line"></div>
+    <div class="timeline" id="qualifications-list">
+      <div class="loading-bar"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="container">
+    <p class="section-label">What I've built</p>
+    <h2 class="section-title">Projects</h2>
+    <p class="section-sub">Real-world work I've shipped</p>
+    <div class="section-line"></div>
+    <div class="projects-grid" id="projects-grid">
+      <div class="loading-bar"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section-alt" id="contact">
+  <div class="container">
+    <p class="section-label">Let's talk</p>
+    <h2 class="section-title">Contact</h2>
+    <p class="section-sub">Open to opportunities & collaborations</p>
+    <div class="section-line"></div>
+    <div class="contact-cards" id="contact-cards">
+      <div class="loading-bar"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p class="footer-name" id="footer-name">David Kennedy Emmanuel</p>
+  <p>Built with Flask & HTML · Hosted on Render & Vercel · 2026</p>
+</footer>
+
+<script src="main.js"></script>
+<script>
+  /* ── MOBILE MENU ── */
+  function toggleMenu() {
+    document.querySelector('.nav-links').classList.toggle('open');
+  }
+
+  /* ── REVEAL ON SCROLL ── */
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
