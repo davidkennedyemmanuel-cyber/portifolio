@@ -3,7 +3,7 @@
    Fetches from Flask backend API
 ══════════════════════════════════════ */
 
-const API_BASE = "http://127.0.0.1:5000"; // ← weka Render URL hapa
+const API_BASE = "https://portifolio-cbnz.onrender.com"; // ← weka Render URL hapa
 
 /* ── FETCH HELPER ── */
 async function get(path) {
